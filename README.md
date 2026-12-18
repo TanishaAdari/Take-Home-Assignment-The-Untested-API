@@ -32,7 +32,7 @@ Make sure you have Node.js and npm installed.
 1. Clone the repository:
 
    ```bash
-   git clone <>
+   git clone <https://github.com/TanishaAdari/Take-Home-Assignment-The-Untested-API>
    ```
 
 2. Navigate to the project directory:
